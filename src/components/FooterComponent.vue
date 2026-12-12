@@ -1,5 +1,5 @@
 <template>
-    <footer class="footer">Copyright 2024 Dalaoge. All rights reserved.</footer>
+    <footer class="footer">Copyright 2026 Dalaoge. All rights reserved.</footer>
 </template>
 
 <style lang="less" scope>

@@ -1,4 +1,5 @@
 <script setup>
+    import Bilibili from '@/assets/icons/bilibili.svg'
     import Github from '@/assets/icons/github.svg'
     import Email from '@/assets/icons/email.svg'
     import Linkedin from '@/assets/icons/linkedin.svg'
@@ -8,6 +9,9 @@
 
 <template>
     <div class="social">
+        <a href="https://space.bilibili.com/1111601" target="_blank" title="https://space.bilibili.com/1111601">
+            <Bilibili />
+        </a>
         <a href="https://github.com/KirisakiAria" target="_blank" title="https://github.com/KirisakiAria">
             <Github />
         </a>

@@ -27,16 +27,14 @@
 <template>
     <main class="home flex">
         <div class="content" :class="{ transparent: !loaded }">
-            <h1 @click="ts.trigger('fx2')">Coding Since 2016</h1>
+            <h1 @click="ts.trigger('fx2')">Coding Since 2013</h1>
             <p class="about" @click="ts.trigger('fx6')">
-                Full-stack engineer with nine years of experience. Representative work: https://abslysis.xyz.
+                I'm a full-stack engineer with over a decade of experience. I developed Abslysis, a data-driven community platform built on Abstract,
+                as well as Bi'an Zizai (《彼岸自在》), a username generator app that once reached 13,000 users.
                 <br />
-                I developed the Flutter app 《彼岸自在》, which was released on multiple app stores and has over 13,000 registered users. The project
-                is open-source and available on my GitHub. I also developed a comprehensive Telegram bot for friend.tech (core feature: an
-                anti-sniping mechanism).
-                <br />
-                Over three years of experience in cryptocurrency development, proficient with libraries such as ethers.js and web3.js, and skilled at
-                building various crypto-related scripts and tools.
+                I'm also a die-hard AI enthusiast—I first got into deep learning back in 2017 and signed up for ChatGPT the very day it launched
+                publicly on November 30, 2022. Today, I delegate most of my work to my army of AI agents. Outside of software development, I'm
+                experimenting with AI to produce a variety of short films.
                 <br />
                 If you’re interested in collaborating, please contact me.
             </p>
